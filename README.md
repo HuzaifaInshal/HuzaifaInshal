@@ -28,10 +28,10 @@
 
 ### Experiments, Demos & Legacy Work
 
-- 📊 **GridScale CSV** - A desktop CSV viewer for 10M+ rows. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/csv-viewer)
-- 📡 **LiteHub** - A low-data Google Workspace + YouTube PWA. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/central-control-dashboard)
-- 🖥️ **Arch Auto-Start Organizer** - Manages KDE auto-start apps per desktop. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/workspace-startup-org)
-- 🧰 **Miscellaneous Scripts** - A compilation of utility scripts. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/miscellanious-scripts)
+- 📊 **GridScale CSV** - A high-speed desktop CSV viewer and editor for 5M–10M+ row files. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/csv-viewer)
+- 📡 **LiteHub** - An ultra-low-data PWA for Google Drive, Docs, Sheets, and YouTube. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/central-control-dashboard)
+- 🖥️ **Arch Auto-Start Organizer** - Routes auto-startup apps to dedicated KDE Plasma virtual desktops on Arch Linux. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/workspace-startup-org)
+- 🧰 **Miscellaneous Scripts** - Utility scripts for file packing, cross-repo diff syncing, and workspace startup automation. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/miscellanious-scripts)
 - 🔍 **Experimental Local AI Integration Setup** - Natural language SQL querying and PDF analytics powered by local AI models in a stateless/non-conversational way. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/experimental-local-AI-integration-setup)
 - 💬 **Experimental Local AI Integration Setup 2** - Local AI models setup in stateful/conversational approach. Implements ReAct pattern with multiple tools. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/experimental-local-AI-integration-setup-2)
 - 🔐 **Wifite Hashcat Automation** - Automates WPA handshake capture and Hashcat workflows using Python on Kali Linux. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/wifite-hashcat-automation-script)
