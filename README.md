@@ -28,8 +28,8 @@
 
 ### Experiments, Demos & Legacy Work
 
-- 📊 **GridScale CSV** - A high-speed desktop CSV viewer and editor for 5M–10M+ row files. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/csv-viewer)
-- 📡 **LiteHub** - An ultra-low-data PWA for Google Drive, Docs, Sheets, and YouTube. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/central-control-dashboard)
+- 📊 **GridScale CSV** - A high-speed desktop CSV viewer and editor for 5M–10M+ row files. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/csv-viewer) [![Download](https://img.shields.io/badge/Download-22C55E?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/csv-viewer/tree/main/main-release)
+- 📡 **LiteHub** - An ultra-low-data PWA for Google Drive, Docs, Sheets, and YouTube. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/central-control-dashboard) [![Live](https://img.shields.io/badge/Live-3B82F6?style=flat&logo=vercel&logoColor=white)](https://central-control-dashboard-seven.vercel.app/)
 - 🖥️ **Arch Auto-Start Organizer** - Routes auto-startup apps to dedicated KDE Plasma virtual desktops on Arch Linux. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/workspace-startup-org)
 - 🧰 **Miscellaneous Scripts** - Utility scripts for file packing, cross-repo diff syncing, and workspace startup automation. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/miscellanious-scripts)
 - 🔍 **Experimental Local AI Integration Setup** - Natural language SQL querying and PDF analytics powered by local AI models in a stateless/non-conversational way. [![Repo](https://img.shields.io/badge/Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/HuzaifaInshal/experimental-local-AI-integration-setup)
